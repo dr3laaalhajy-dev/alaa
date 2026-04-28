@@ -7,3 +7,6 @@ credentials.json
 secrets.json
 __pycache__/
 *.pyc
+*.sqlite3
+*.db
+*.log
